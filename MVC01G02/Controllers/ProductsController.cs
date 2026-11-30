@@ -99,7 +99,12 @@ namespace MVC01G02.Controllers
         //    else
         //        return View();
         //}
-
+        // -------------------------------------------------------------------------------------------------------------------------------------
+        // MVC Session02 
+        public IActionResult Search(ProductFilter productFilter)
+        {
+            return Json(new { productFilter.Term, productFilter.Page, productFilter.MinPrice });
+        }
 
 
     }
